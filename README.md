@@ -41,6 +41,8 @@ This lab simulates a **dual-router enterprise access layer** with full gateway r
 
 ## 🗺 Topology
 
+![Network topology](images/topology.png)
+
 ```
                          ┌─────────┐
                          │   ISP   │  10.1.1.0/24
@@ -358,3 +360,39 @@ The HSRP active/standby roles are **split deliberately** across R1 and R2 to loa
 ---
 
 *Built as part of CCNA 200-301 exam preparation. Lab designed to cover exam domains: Network Fundamentals, Network Access, IP Connectivity, and IP Services.*
+
+---
+
+## 📸 Screenshots
+
+**Ping**
+
+![Ping](images/01-ping.png)
+
+**Web browser**
+
+![Web browser](images/02-web-browser.png)
+
+**R2 ping**
+
+![R2 ping](images/03-r2-ping.png)
+
+**R2 HSRP brief**
+
+![R2 HSRP brief](images/04-r2-hsrp-brief.png)
+
+**R1 HSRP brief**
+
+![R1 HSRP brief](images/05-r1-hsrp-brief.png)
+
+**R1 HSRP brief**
+
+![R1 HSRP brief](images/06-r1-hsrp-brief.png)
+
+**ISP IP route**
+
+![ISP IP route](images/07-isp-ip-route.png)
+
+**DHCP server pools**
+
+![DHCP server pools](images/08-dhcp-server-pools.png)
